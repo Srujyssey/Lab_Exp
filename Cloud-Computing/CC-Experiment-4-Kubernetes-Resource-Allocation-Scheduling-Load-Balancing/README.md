@@ -392,7 +392,7 @@ The screenshots include:
 
 ## 10. Author
 
-**Krupa Akki**
+**Srujana Patil**
 
 CSE (Artificial Intelligence)
 
