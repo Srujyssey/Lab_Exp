@@ -570,11 +570,11 @@ git push origin main
 
 # 20. Author
 
-## Krupa Akki
+##Srujana Patil
 
 **CSE (Artificial Intelligence) Student**
 
-GitHub: [Krupa1310](https://github.com/Krupa1310)
+
 
 ### Project Highlights
 
