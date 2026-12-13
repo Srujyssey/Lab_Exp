@@ -175,5 +175,5 @@ The experiment successfully demonstrated the deployment and management of multip
 
 ## 9. Author
 
-**Krupa Akki**  
+**Srujana Patil**  
 K.L.E. Technological University, Hubli
